@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 268" width="1000" height="268" role="img" aria-labelledby="title desc">
+  <title id="title">Station Cat</title>
+  <desc id="desc">Indie games, practical tools and original music. A cat sits by an arched station window beside a record player.</desc>
+  <defs>
+    <clipPath id="window"><path d="M662 220V126a113 113 0 0 1 226 0v94Z"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="998" height="266" rx="24" fill="#172523" stroke="#405550" stroke-width="2"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <circle cx="60" cy="56" r="5" fill="#F2AA73"/>
+    <text x="77" y="63" fill="#F3ECDD" font-size="18" font-weight="700" letter-spacing="3.5">INDEPENDENT STUDIO</text>
+    <text x="49" y="157" fill="#F3ECDD" font-size="93" font-weight="700" letter-spacing="-4">Station Cat</text>
+    <path d="M55 183H524" stroke="#405550" stroke-width="2"/>
+    <text x="55" y="224" fill="#C0D5C4" font-size="24" font-weight="600">Indie games · Practical tools · Original music</text>
+  </g>
+  <g clip-path="url(#window)">
+    <rect x="660" y="12" width="232" height="210" fill="#294541"/>
+    <circle cx="825" cy="63" r="23" fill="#FFE7AC"/>
+    <circle cx="714" cy="61" r="2.6" fill="#FFE7AC"/>
+    <circle cx="736" cy="39" r="2" fill="#FFE7AC"/>
+    <circle cx="856" cy="93" r="2.4" fill="#FFE7AC"/>
+    <path d="M650 153 696 113 735 136 768 107 847 148 900 115v109H650Z" fill="#446B5D"/>
+    <path d="M650 180q60-26 121-13t130-9v67H650Z" fill="#36594E"/>
+    <path d="M650 194h250M650 204h250" stroke="#405550" stroke-width="2"/>
+    <path d="M775 14v211M664 125h222" stroke="#8DAC99" stroke-width="3" opacity=".7"/>
+  </g>
+  <path d="M662 220V126a113 113 0 0 1 226 0v94" fill="none" stroke="#8DAC99" stroke-width="5"/>
+  <path d="M823 218c34-1 36-30 17-34-11-2-15 7-13 12" fill="none" stroke="#182926" stroke-width="10" stroke-linecap="round"/>
+  <path d="M743 220v-15a38 38 0 0 1 32-37l43 8 20 44Z" fill="#182926"/>
+  <path d="m751 150-2-28q0-4 4-2l22 14q14-3 28 0l22-14q4-2 4 2l-2 31q7 9 7 21c0 18-19 28-44 28-26 0-44-11-44-28q0-13 5-24Z" fill="#182926"/>
+  <path d="m759 144-1-11 10 8m45 0 10-8-1 11" fill="none" stroke="#C49581" stroke-width="3" stroke-linecap="round"/>
+  <path d="M766 170q5-5 10 0m27 0q5-5 10 0m-26 8h4" stroke="#FCE2A4" fill="none" stroke-width="3" stroke-linecap="round"/>
+  <rect x="626" y="198" width="86" height="22" rx="5" fill="#B46955"/>
+  <ellipse cx="656" cy="199" rx="22" ry="6" fill="#182926"/>
+  <ellipse cx="656" cy="199" rx="6" ry="2.5" fill="#FFE7AC"/>
+  <path d="M700 195v-8h-10l-12 10" stroke="#8DAC99" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <circle cx="700" cy="210" r="2.5" fill="#FFE7AC"/>
+  <rect x="615" y="220" width="301" height="8" rx="4" fill="#8DAC99"/>
+</svg>
